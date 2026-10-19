@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #f7f8fa;
+  --bg-card: #ffffff;
+  --bg-subtle: #eff2f7;
+  --bg-navy: #0a1428;
+  --text-main: #0c1629;
+  --text-body: #2c384e;
+  --text-muted: #5c6b82;
+  --border-line: #dce3ee;
+  --kor-red: #e11d48;
+  --kor-blue: #1d4ed8;
+  --accent-amber: #d97706;
+  --accent-emerald: #059669;
+}
+
+.dark {
+  --bg-page: #070e1c;
+  --bg-card: #0f1b31;
+  --bg-subtle: #152440;
+  --bg-navy: #040914;
+  --text-main: #f1f5f9;
+  --text-body: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-line: #1e3152;
+  --kor-red: #fb7185;
+  --kor-blue: #60a5fa;
+  --accent-amber: #fbbf24;
+  --accent-emerald: #34d399;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: "Pretendard Variable", Pretendard, "Noto Sans KR", "Apple SD Gothic Neo", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  font-size: 18px;
+  line-height: 1.65;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Editorial Typography & Sizing Rules (Section 2 Compliance) */
+.title-hero {
+  font-size: clamp(36px, 5.4vw, 72px);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  font-weight: 900;
+}
+
+.title-section {
+  font-size: clamp(30px, 3.6vw, 42px);
+  line-height: 1.16;
+  letter-spacing: -0.035em;
+  font-weight: 850;
+}
+
+.stat-giant {
+  font-size: clamp(48px, 5.5vw, 76px);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.body-editorial {
+  font-size: clamp(17px, 1.25vw, 19px);
+  line-height: 1.72;
+}
+
+.caption-editorial {
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-subtle);
+}
+::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
